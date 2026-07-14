@@ -2,6 +2,9 @@
 
 A sense-and-regulate companion robot designed to detect emotional states and respond with appropriate regulatory actions — think service dog for emotional regulation.
 
+> [!NOTE]
+> This organization is a snapshot of the team's work as submitted to [RoboHacks](https://hackiterate.com/robohacks?tab=submissions&submission=a340d5b2-9fc9-481c-a666-1d24ae5e94a9) on April 12, 2026.
+
 ## Overview
 
 Ruby is built around a continuous loop: **sense → understand → score → act**. Sensory inputs (visual, audio, text) are triaged, processed for emotional content using VAD (Valence-Arousal-Dominance) scoring, recorded, and responded to with calibrated actions. Ruby's eyes display the current emotional state in real time, and can switch into a summary mode to give Mom a quick "how was the day" stoplight readout.
